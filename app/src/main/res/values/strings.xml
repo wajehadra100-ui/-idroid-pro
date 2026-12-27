@@ -1,0 +1,145 @@
+<resources>
+    <string name="app_name">iDroid Pro</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_control">التحكم</string>
+    <string name="nav_island">الجزيرة</string>
+    <string name="nav_device">الجهاز</string>
+
+    <!-- Common -->
+    <string name="label_infinix_profile">متوافق مع Infinix Smart 8 Pro</string>
+    <string name="label_detected_device">الجهاز المكتشف</string>
+    <string name="label_refresh_now">تحديث القراءة</string>
+    <string name="label_open_settings">فتح الإعدادات</string>
+    <string name="label_enabled">مفعّل</string>
+    <string name="label_disabled">متوقف</string>
+    <string name="label_active">نشط</string>
+    <string name="label_inactive">غير نشط</string>
+    <string name="msg_action_unavailable">هذا الإجراء غير متاح على هذا الجهاز حالياً</string>
+    <string name="msg_torch_unavailable">فلاش الكاميرا غير متوفر على هذا الجهاز</string>
+    <string name="msg_torch_on">تم تشغيل المصباح</string>
+    <string name="msg_torch_off">تم إطفاء المصباح</string>
+    <string name="msg_saved">تم حفظ الإعدادات</string>
+    <string name="msg_preset_applied">تم تطبيق وضع %1$s</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_morning">صباح الخير</string>
+    <string name="home_greeting_afternoon">مساء الخير</string>
+    <string name="home_greeting_evening">ليلة هادئة</string>
+    <string name="home_quick_apps">تطبيقات وأدوات سريعة</string>
+    <string name="home_status_title">حالة النظام المباشرة</string>
+    <string name="home_battery">البطارية</string>
+    <string name="home_storage">التخزين</string>
+    <string name="home_memory">الذاكرة RAM</string>
+    <string name="home_charging">جاري الشحن</string>
+    <string name="home_discharging">وضع البطارية</string>
+    <string name="home_full">ممتلئة</string>
+    <string name="home_timer_card">المؤقت السريع</string>
+    <string name="home_timer_running">قيد التشغيل في الجزيرة</string>
+    <string name="home_timer_idle">اضغط لبدء عداد الوقت المباشر</string>
+    <string name="home_start">تشغيل</string>
+    <string name="home_pause">إيقاف</string>
+    <string name="home_reset">إعادة</string>
+
+    <!-- Quick Apps -->
+    <string name="app_camera">الكاميرا</string>
+    <string name="app_phone">الهاتف</string>
+    <string name="app_messages">الرسائل</string>
+    <string name="app_browser">المتصفح</string>
+    <string name="app_clock">الساعة</string>
+    <string name="app_settings">الإعدادات</string>
+    <string name="app_display">الشاشة</string>
+    <string name="app_sound">الصوت</string>
+
+    <!-- Control Center -->
+    <string name="control_title">مركز التحكم</string>
+    <string name="control_subtitle">تحكم فوري بالسطوع والصوت والمصباح وإعدادات النظام</string>
+    <string name="control_wifi">واي فاي</string>
+    <string name="control_bluetooth">بلوتوث</string>
+    <string name="control_mobile_data">بيانات الجوال</string>
+    <string name="control_airplane">وضع الطيران</string>
+    <string name="control_brightness">سطوع الشاشة</string>
+    <string name="control_volume">صوت الوسائط</string>
+    <string name="control_flashlight">المصباح</string>
+    <string name="control_display_hz">تحديث الشاشة</string>
+    <string name="control_battery_saver">توفير الطاقة</string>
+    <string name="control_focus">وضع التركيز</string>
+    <string name="control_hotspot">نقطة الاتصال</string>
+    <string name="control_connected">متصل</string>
+    <string name="control_offline">غير متصل</string>
+    <string name="control_mobile">بيانات</string>
+    <string name="control_tools_section">أدوات سريعة</string>
+
+    <!-- Magic Ring / Dynamic Island Studio -->
+    <string name="island_title">الجزيرة التفاعلية</string>
+    <string name="island_subtitle">معايرة الحلقة السحرية Magic Ring لفتحة كاميرا Infinix Smart 8 Pro</string>
+    <string name="island_preview_badge">معاينة تفاعلية داخل التطبيق</string>
+    <string name="island_enable">تفعيل الجزيرة أعلى التطبيق</string>
+    <string name="island_presets">أوضاع جاهزة</string>
+    <string name="island_preset_infinix">Smart 8 Pro</string>
+    <string name="island_preset_compact">مضغوط</string>
+    <string name="island_preset_wide">واسع</string>
+    <string name="island_width">عرض الكبسولة</string>
+    <string name="island_height">ارتفاع الكبسولة</string>
+    <string name="island_offset">الإزاحة العمودية (الكاميرا)</string>
+    <string name="island_accent">لون الإضاءة المحيطة</string>
+    <string name="island_test_events">اختبار تأثيرات الحلقة</string>
+    <string name="island_event_idle">مضغوط</string>
+    <string name="island_event_charging">الشحن</string>
+    <string name="island_event_timer">مؤقت</string>
+    <string name="island_event_call">مكالمة</string>
+    <string name="island_event_notice">إشعار</string>
+    <string name="island_event_call_sample">مكالمة واردة — معاينة</string>
+    <string name="island_event_notice_sample">إشعار تجريبي: وضع 90Hz جاهز</string>
+    <string name="island_tap_hint">اضغط على الكبسولة لتوسيعها أو طيّها</string>
+
+    <!-- Device Compatibility -->
+    <string name="device_title">توافق الجهاز</string>
+    <string name="device_subtitle">بيانات العتاد الحقيقية ونصائح تحسين الأداء</string>
+    <string name="device_profile_match">تم التعرف على Infinix Smart 8 Pro</string>
+    <string name="device_profile_compatible">يعمل بوضع التوافق لـ Infinix Smart 8 Pro</string>
+    <string name="device_specs_title">المواصفات الحقيقية للجهاز</string>
+    <string name="device_spec_model">الطراز</string>
+    <string name="device_spec_manufacturer">الشركة</string>
+    <string name="device_spec_android">نظام أندرويد</string>
+    <string name="device_spec_hardware">المعالج / المنصة</string>
+    <string name="device_spec_display">دقة الشاشة</string>
+    <string name="device_spec_refresh">معدل التحديث</string>
+    <string name="device_spec_voltage">جهد البطارية</string>
+    <string name="device_spec_temp">حرارة البطارية</string>
+    <string name="device_spec_health">حالة البطارية</string>
+    <string name="device_health_good">ممتازة</string>
+    <string name="device_health_other">تحتاج متابعة</string>
+    <string name="device_tips_title">دليل تحسين Infinix Smart 8 Pro</string>
+    <string name="tip_90hz_title">تفعيل سلاسة 90Hz</string>
+    <string name="tip_90hz_desc">اضبط معدل تحديث الشاشة على 90 هرتز من إعدادات العرض للحصول على حركات iDroid فائقة السلاسة.</string>
+    <string name="tip_magic_ring_title">إعداد الحلقة السحرية Magic Ring</string>
+    <string name="tip_magic_ring_desc">تأكد من تفعيل Magic Ring من المزايا الخاصة في XOS لتظهر حالة الشحن والمكالمات حول فتحة الكاميرا.</string>
+    <string name="tip_battery_title">إدارة البطارية 5000mAh</string>
+    <string name="tip_battery_desc">فعّل التحسين التكيفي للبطارية لضمان أطول عمر تشغيل أثناء استخدام الواجهات التفاعلية.</string>
+    <string name="tip_launcher_title">ضبط التطبيقات الافتراضية</string>
+    <string name="tip_launcher_desc">يمكنك إدارة الواجهة الرئيسية والتطبيقات الافتراضية بسهولة من إعدادات النظام.</string>
+    <string name="theme_section_title">مظهر التطبيق</string>
+    <string name="theme_dark">داكن زجاجي</string>
+    <string name="theme_light">فاتح بلوري</string>
+    <string name="theme_system">تلقائي</string>
+
+    <!-- Home Launcher / System Mode -->
+    <string name="launcher_card_title">تفعيل iDroid كواجهة نظام</string>
+    <string name="launcher_status_active">مفعّل كشاشة رئيسية افتراضية</string>
+    <string name="launcher_status_inactive">غير مفعّل كواجهة رئيسية بعد</string>
+    <string name="launcher_set_default_btn">تعيين كواجهة رئيسية</string>
+    <string name="launcher_manage_btn">إدارة الواجهة الرئيسية</string>
+    <string name="launcher_install_note">لتثبيت التطبيق على هاتفك: صدّر ملف APK من قائمة الإعدادات في المنصة وثبّته على جهاز Infinix Smart 8 Pro ثم فعّله كواجهة رئيسية.</string>
+    <string name="launcher_safe_note">ملاحظة: التطبيق يغيّر واجهة النظام ومركز التحكم بأمان دون تعديل أو حذف نظام أندرويد الأصلي (XOS)، ويمكنك التبديل في أي وقت.</string>
+    <string name="launcher_activated_msg">تم تفعيل iDroid Pro كواجهة رئيسية بنجاح</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_aurora_wallpaper">خلفية ضوئية متدرجة بأسلوب iDroid</string>
+    <string name="cd_device_banner">رسم توضيحي زجاجي للحلقة التفاعلية</string>
+    <string name="cd_magic_ring">كبسولة الجزيرة التفاعلية</string>
+    <string name="cd_toggle_flash">تبديل المصباح الخلفي</string>
+    <string name="cd_brightness_icon">أيقونة السطوع</string>
+    <string name="cd_volume_icon">أيقونة الصوت</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "iDroid Pro",
+  "description": "مركز تحكم وجزيرة تفاعلية وأدوات توافق ذكية بأسلوب iDroid مخصصة لجهاز Infinix Smart 8 Pro",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
